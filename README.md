@@ -8,3 +8,5 @@ Digital design projects in Verilog, built with open-source tools
   - `op`: 00 = add, 01 = subtract, 10 = multiply, 11 = divide
   - 8-bit result, because the largest answer is 15 × 15 = 225
   - `error` flag goes high on divide by zero
+- **Optimization:** `calculator_shared.v` shares one adder for add and subtract
+  (a − b = a + ~b + 1): 438 → 420 cells in Yosys, same test results.
