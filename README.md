@@ -1,0 +1,10 @@
+# vlsi-projects
+
+Digital design projects in Verilog, built with open-source tools
+(Icarus Verilog, GTKWave, Yosys, OpenLane, Sky130).
+
+## Projects
+- **calculator/**: 4-bit calculator (add, subtract, multiply, divide)
+  - `op`: 00 = add, 01 = subtract, 10 = multiply, 11 = divide
+  - 8-bit result, because the largest answer is 15 × 15 = 225
+  - `error` flag goes high on divide by zero
