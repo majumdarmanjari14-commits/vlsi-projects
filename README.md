@@ -10,3 +10,4 @@ Digital design projects in Verilog, built with open-source tools
   - `error` flag goes high on divide by zero
 - **Optimization:** `calculator_shared.v` shares one adder for add and subtract
   (a − b = a + ~b + 1): 438 → 420 cells in Yosys, same test results.
+- **adders/**: full adder and 4-bit ripple-carry adder, verified on all 512 input combinations with a self-checking testbench
