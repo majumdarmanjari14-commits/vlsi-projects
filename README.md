@@ -11,3 +11,4 @@ Digital design projects in Verilog, built with open-source tools
 - **Optimization:** `calculator_shared.v` shares one adder for add and subtract
   (a − b = a + ~b + 1): 438 → 420 cells in Yosys, same test results.
 - **adders/**: full adder and 4-bit ripple-carry adder, verified on all 512 input combinations with a self-checking testbench
+- **barrel_shifter/**: 8-bit logarithmic barrel shifter (3 mux stages), verified on all 2,048 inputs; 24 cells, 3-level path in Yosys, identical to synthesized `<<`
