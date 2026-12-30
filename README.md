@@ -12,3 +12,6 @@ Digital design projects in Verilog, built with open-source tools
   (a − b = a + ~b + 1): 438 → 420 cells in Yosys, same test results.
 - **adders/**: full adder and 4-bit ripple-carry adder, verified on all 512 input combinations with a self-checking testbench
 - **barrel_shifter/**: 8-bit logarithmic barrel shifter (3 mux stages), verified on all 2,048 inputs; 24 cells, 3-level path in Yosys, identical to synthesized `<<`
+- **traffic_light/**: Moore FSM traffic light controller (4 states, 3-block style)
+  with a side-road car sensor; safety-property testbench (one road always red);
+  6 flip-flops in Yosys
