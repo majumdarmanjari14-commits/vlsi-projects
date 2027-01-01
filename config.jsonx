@@ -1,8 +1,0 @@
-{
-  "DESIGN_NAME": "traffic_light",
-  "VERILOG_FILES": ["dir::traffic_light.v"],
-  "CLOCK_PORT": "clk",
-
-  "CLOCK_PERIOD": 20
-}
-
