@@ -23,5 +23,5 @@ Digital design projects in Verilog, built with open-source tools
     (worst setup slack +13.2 ns). The same design also closed timing at
     200 MHz (slack +1.2 ns). so it worked. 
 
-  ![State diagram](traffic_light/state_diagram.jpeg)
-  ![Chip layout](traffic_light/layout.png)
+  ![State diagram](traffic_light/state%20diagram%20of%20FSM.jpeg)
+  ![Chip layout](traffic_light/layout.png.png)
